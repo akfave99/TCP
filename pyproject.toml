@@ -1,0 +1,51 @@
+[project]
+name = "tcp"
+version = "0.1.8"
+description = "Local-only macOS process monitoring agent"
+license = "MIT"
+license-files = ["LICENSE"]
+requires-python = ">=3.11"
+dependencies = [
+    "anyio>=4.14.2",
+    "certifi>=2026.10.19",
+    "click>=8.1",
+    "httpx>=0.28.1",
+    "openpyxl>=3.1.5",
+    "psutil>=5.9",
+    "sqlcipher3>=0.6.5",
+    "pyobjc-framework-Security>=10.0",
+]
+
+[project.scripts]
+tcp = "tcp.cli:main"
+
+[dependency-groups]
+desktop = [
+    "pyside6-essentials>=6.8",
+    "rumps>=0.4",
+    "py2app>=0.28",
+    "pyobjc-framework-UserNotifications>=10.0",
+]
+dev = [
+    "pytest>=8.0",
+    "ruff>=0.6",
+]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["tcp"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-ra"
+

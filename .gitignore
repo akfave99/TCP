@@ -1,0 +1,81 @@
+# Dependencies
+node_modules/
+.pnpm-store/
+
+# Build outputs
+dist/
+build/
+out/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Environment
+.env
+.env.local
+.env.*.local
+
+# Logs
+*.log
+npm-debug.log*
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+.pytest_cache/
+.ruff_cache/
+
+# Local releases and machine-specific installer. Recreate the cask with a
+# public URL only after the release and its rights have been reviewed.
+/release/
+/scripts/*.private.sh
+*.app/
+*.dmg
+*.pkg
+
+# Artwork is local until its origin and redistribution rights are documented.
+/assets/*.png
+/assets/*.icns
+
+# Collected user data and credentials do not belong in the public repository.
+*.pcap
+*.pcapng
+*.cap
+*.har
+*.jsonl
+*.rtf
+*.csv
+*.db
+*.db-*
+*.sqlite
+*.sqlite3
+*.xlsx
+*.p12
+*.pfx
+*.p8
+*.key
+*.pem
+*.mobileprovision
+.env.*
+!.env.example
+.augment/
+
+
+!/TCP.app/
+
+*.app/
+*.dmg
+*.p12
+*.mobileprovision
+*.pcap*
+*.sqlite*
+*.db
